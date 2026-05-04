@@ -186,8 +186,8 @@ if calculate_btn:
     # Přidání výpočtových hodnot k bodu N
     df_results_full["D' [mm]"] = "-"
     df_results_full["n' [min⁻¹]"] = "-"
-    df_results_full.loc[0, "D' [mm]"] = round(D_theo_mm, 1)
-    df_results_full.loc[0, "n' [min⁻¹]"] = round(n_theo, 1)
+    df_results_full.loc[0, "D' [mm]"] = str(round(D_theo_mm, 1))
+    df_results_full.loc[0, "n' [min⁻¹]"] = str(round(n_theo, 1))
     
     df_results_full["D [mm]"] = D_real * 1000
     df_results_full["n [min⁻¹]"] = n_sync
